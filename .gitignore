@@ -1,0 +1,11 @@
+# Credenciais locais: nunca enviar ao GitHub
+src/config/secrets.h
+
+.vscode/
+.idea/
+.DS_Store
+*.o
+*.d
+*.elf
+*.bin
+*.hex
